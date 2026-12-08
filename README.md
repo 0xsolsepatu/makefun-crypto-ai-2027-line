@@ -28,19 +28,24 @@ This line commits to all of those:
 - **Bold:** a machine outspending every individual human wallet
   would surprise most readers today.
 - **Plausible, earned:** the rails already exist and are growing —
-  x402 went from launch in May 2025 to ~235M cumulative payments
-  (~$56M) by late Oct 2026 (Coinbase Agentic Market data, see
-  grounding below); the claim is one agent beating any *single*
-  human wallet, not agents outspending all humans combined.
+  x402 went from launch in May 2025 to 235,515,384 cumulative
+  payments ($56.37M) by 25 Oct 2026 (Grey Area Labs, "What Is
+  x402?", 24 Nov 2026, from Coinbase Agentic Market data pulled
+  26 Oct 2026); the claim is one agent beating any *single* human
+  wallet, not agents outspending all humans combined.
 
 ## Grounding (verified against sources, 8 Dec 2026)
 
 - Stablecoins settled ~$33 trillion in 2025, surpassing Visa's
   ~$16.7 trillion (Binance Research / Artemis data).
 - Coinbase's x402 protocol (launched May 2025) lets software pay per
-  API call in stablecoins: ~235.5M cumulative payments worth ~$56.4M
-  from May 2025 to 25 Oct 2026 (Coinbase Agentic Market data,
-  checked 26 Oct 2026). The often-quoted "75M payments in 30 days"
+  API call in stablecoins: 235,515,384 cumulative payments worth
+  $56.37M from 9 May 2025 to 25 Oct 2026, from 895,784 wallet
+  addresses (Grey Area Labs, "What Is x402?", 24 Nov 2026, table
+  "Payments to date", citing Coinbase Agentic Market data endpoints
+  pulled 26 Oct 2026 ~23:00 UTC; the same series reached
+  238,097,854 payments / ~$56.95M by 7 Nov 2026). The often-quoted
+  "75M payments in 30 days"
   figure is a frozen x402.org dashboard counter, unchanged from
   Dec 2025 to Oct 2026, so it is not October's monthly volume —
   independent series put the 30 days to late Oct 2026 far lower
