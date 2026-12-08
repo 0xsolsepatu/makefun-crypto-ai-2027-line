@@ -27,23 +27,27 @@ This line commits to all of those:
   by December 2027 the claim is true or false, wallet by wallet.
 - **Bold:** a machine outspending every individual human wallet
   would surprise most readers today.
-- **Plausible, earned:** the rails already exist and are compounding
-  fast — x402 went from launch in May 2025 to ~75M payments in a
-  single month by Oct 2026 (see grounding below); the claim is one
-  agent beating any *single* human wallet, not agents outspending
-  all humans combined.
+- **Plausible, earned:** the rails already exist and are growing —
+  x402 went from launch in May 2025 to ~235M cumulative payments
+  (~$56M) by late Oct 2026 (Coinbase Agentic Market data, see
+  grounding below); the claim is one agent beating any *single*
+  human wallet, not agents outspending all humans combined.
 
 ## Grounding (verified against sources, 8 Dec 2026)
 
 - Stablecoins settled ~$33 trillion in 2025, surpassing Visa's
   ~$16.7 trillion (Binance Research / Artemis data).
 - Coinbase's x402 protocol (launched May 2025) lets software pay per
-  API call in stablecoins: ~165M payments / ~$50M cumulative,
-  ~75M payments in the 30 days to Oct 2026, ~99% in USDC
-  (Coinbase / CoinDesk, Aug 2026). AI agents cannot open bank
-  accounts or hold cards, so programmable dollars are their native
-  money; Visa itself wrote in July 2026 that cards fit consumer
-  "macro" purchases while stablecoins suit machine micropayments.
+  API call in stablecoins: ~235.5M cumulative payments worth ~$56.4M
+  from May 2025 to 25 Oct 2026 (Coinbase Agentic Market data,
+  checked 26 Oct 2026). The often-quoted "75M payments in 30 days"
+  figure is a frozen x402.org dashboard counter, unchanged from
+  Dec 2025 to Oct 2026, so it is not October's monthly volume —
+  independent series put the 30 days to late Oct 2026 far lower
+  (~3.1M payments). AI agents cannot open bank accounts or hold
+  cards, so programmable dollars are their native money; Visa
+  itself wrote in July 2026 that cards fit consumer "macro"
+  purchases while stablecoins suit machine micropayments.
 - The US GENIUS Act (July 2025) gave stablecoins a federal legal
   foundation.
 - Honest caveat: TRM Labs found only ~0.6–7.5% of x402 settlements
