@@ -27,9 +27,11 @@ This line commits to all of those:
   by December 2027 the claim is true or false, wallet by wallet.
 - **Bold:** a machine outspending every individual human wallet
   would surprise most readers today.
-- **Plausible, earned:** the rails already exist and are growing
-  fast (see grounding below); the claim is one agent beating any
-  *single* human wallet, not agents outspending all humans combined.
+- **Plausible, earned:** the rails already exist and are compounding
+  fast — x402 went from launch in May 2025 to ~75M payments in a
+  single month by Oct 2026 (see grounding below); the claim is one
+  agent beating any *single* human wallet, not agents outspending
+  all humans combined.
 
 ## Grounding (verified against sources, 8 Dec 2026)
 
