@@ -11,9 +11,10 @@ on-chain. Grounded in verified 2025-2026 trends:
 - Stablecoins settled ~$33T in 2025, surpassing Visa (~$16.7T)
   (Binance Research / Artemis).
 - Coinbase's x402 (May 2025) lets agents pay per API call in USDC:
-  ~165M payments / ~$50M cumulative, ~75M payments in the 30 days to
-  Oct 2026, ~99% in USDC; agents cannot open bank accounts or hold
-  cards, so programmable dollars are their native money.
+  235,515,384 cumulative payments worth $56.37M (9 May 2025–25 Oct
+  2026), ~3.1M payments in the 30 days to late Oct 2026. Agents
+  cannot open bank accounts or hold cards, so programmable dollars
+  are their native money.
 - The US GENIUS Act (July 2025) gave stablecoins a federal legal
   foundation, letting builders commit real products to these rails.
 
